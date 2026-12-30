@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 1 课 · 物联网是什么：一张图看懂四层模型</title>
+<link rel="stylesheet" href="../assets/base.css">
+</head>
+<body>
+<main>
+<p class="kicker">智能物联网 · 第 1 课 · 预计 15 分钟</p>
+<h1>物联网是什么：一张图看懂四层模型</h1>
+<p class="sub">学完这一课，你能用一句话回答「什么是物联网」，并把全课 14 章分到四层里。</p>
+
+<h2>一、先记一句话</h2>
+<p>课件第 9 页的定义，去掉修饰语就是：</p>
+<blockquote>一个基于互联网、传统电信网等信息载体，让所有能被<strong>独立寻址</strong>的普通物理对象实现<strong>互联互通</strong>的网络。</blockquote>
+<p>大白话：<strong>给普通的「东西」装上嘴和耳朵，再让它们自己联网说话。</strong></p>
+
+<p>这句话有三个重要特征。把它拆成三步来记：</p>
+<div class="flow">
+  <div class="step"><b>对象设备化</b><span>东西能感知、能报数</span></div>
+  <div class="step"><b>终端互联化</b><span>设备自己联网</span></div>
+  <div class="step"><b>服务智能化</b><span>数据变成服务</span></div>
+  <div class="step"><b>普适化</b><span>随时、随处可用</span></div>
+</div>
+<p class="sub">前三个是课件原文；第四个是对「普适服务智能化」的拆解。</p>
+
+<table>
+  <tr><th>特征</th><th>一句话</th><th>生活例子</th></tr>
+  <tr><td>普通对象设备化</td><td>给东西装上「嘴和耳朵」</td><td>快递盒贴上 RFID 标签</td></tr>
+  <tr><td>自治终端互联化</td><td>设备自己联网，不用人手动输</td><td>共享单车锁自己上报位置</td></tr>
+  <tr><td>普适服务智能化</td><td>后台数据变成随手的服务</td><td>手机里看到「快递到了」</td></tr>
+</table>
+
+<h2>二、核心：物联网四层模型</h2>
+<p>点下面的每一层，看它负责什么、对应第几章、举个什么例子。</p>
+
+<div class="stacks" id="layers">
+  <button class="layer" type="button" aria-expanded="false">
+    <span class="name">综合应用层</span><span class="one-line">信息应用</span>
+    <div class="detail">
+      <p>把数据变成对人有用的服务：智能物流、智能电网、绿色建筑、智能交通、双碳监测。</p>
+      <p><strong>例子：</strong>手机地图显示「前方拥堵 300 米」。</p>
+      <span class="chapter">第 13 章 · 智能决策</span>
+    </div>
+  </button>
+  <button class="layer" type="button" aria-expanded="false">
+    <span class="name">管理服务层</span><span class="one-line">信息处理</span>
+    <div class="detail">
+      <p>存数据、查数据、挖规律、管安全：数据库、海量存储、搜索引擎、数据挖掘、信息安全与隐私。</p>
+      <p><strong>例子：</strong>快递柜后台记录「哪个格子放了谁的包裹」。</p>
+      <span class="chapter">第 10–14 章</span>
+    </div>
+  </button>
+  <button class="layer" type="button" aria-expanded="false">
+    <span class="name">网络构建层</span><span class="one-line">信息传输</span>
+    <div class="detail">
+      <p>把设备连起来传数据：Wi-Fi、4G/5G、蓝牙、ZigBee、LoRa、卫星定位通信。</p>
+      <p><strong>例子：</strong>快递柜通过 4G 把状态上报云端。</p>
+      <span class="chapter">第 6–9 章</span>
+    </div>
+  </button>
+  <button class="layer" type="button" aria-expanded="false">
+    <span class="name">感知识别层</span><span class="one-line">信息生成</span>
+    <div class="detail">
+      <p>从物理世界拿数据：RFID、条形码、传感器、摄像头、GPS、智能手机。它是所有上层的地基。</p>
+      <p><strong>例子：</strong>取快递时扫的二维码、快递柜上的刷卡器。</p>
+      <span class="chapter">第 2–5 章</span>
+    </div>
+  </button>
+</div>
+<p class="sub">记忆顺序从下往上：<strong>感知 → 网络 → 管理 → 应用</strong>，正好是数据的一生：生成 → 传输 → 处理 → 使用。</p>
+
+<h2>三、一个例子走完四层：智能快递柜</h2>
+<table>
+  <tr><th>步骤</th><th>发生了什么</th><th>属于哪一层</th></tr>
+  <tr><td>1</td><td>扫码枪/摄像头读取出入库的运单号</td><td>感知识别层</td></tr>
+  <tr><td>2</td><td>柜子通过 4G / Wi-Fi 把状态发到服务器</td><td>网络构建层</td></tr>
+  <tr><td>3</td><td>云端数据库记录包裹在几号柜、几号格</td><td>管理服务层</td></tr>
+  <tr><td>4</td><td>App 给你发取件码，超时提醒</td><td>综合应用层</td></tr>
+</table>
+
+<h2>四、小测（点选项，立刻出对错）</h2>
+
+<div class="quiz" data-answer="3">
+  <p>1. 下列哪一项不属于物联网的三个重要特征？</p>
+  <button class="opt" type="button">普通对象设备化</button>
+  <button class="opt" type="button">自治终端互联化</button>
+  <button class="opt" type="button">普适服务智能化</button>
+  <button class="opt" type="button">网络带宽最大化</button>
+  <div class="fb"></div>
+</div>
+
+<div class="quiz" data-answer="0">
+  <p>2. 负责「信息生成」的是四层模型中的哪一层？</p>
+  <button class="opt" type="button">感知识别层</button>
+  <button class="opt" type="button">网络构建层</button>
+  <button class="opt" type="button">管理服务层</button>
+  <button class="opt" type="button">综合应用层</button>
+  <div class="fb"></div>
+</div>
+
+<div class="quiz" data-answer="1">
+  <p>3. 第 6–9 章（无线网络、移动通信、新兴通信）属于哪一层？</p>
+  <button class="opt" type="button">感知识别层</button>
+  <button class="opt" type="button">网络构建层</button>
+  <button class="opt" type="button">管理服务层</button>
+  <button class="opt" type="button">综合应用层</button>
+  <div class="fb"></div>
+</div>
+
+<h2>五、来源与下一步</h2>
+<ul>
+  <li>定义与三个特征：课件第 9 页（<a href="../课件文字稿/第1章_物联网概述_文字稿.md">第 1 章文字稿</a>）。</li>
+  <li>四层模型与各层职责：课件第 12–13 页。</li>
+  <li>全课地图与各章考点：<a href="../00_复习总纲.md">00_复习总纲.md</a>。</li>
+  <li>下一课：<strong>第 2 课 · 条形码与 RFID</strong>（感知识别层的第一种「嘴」）。</li>
+</ul>
+<p>看不懂的地方，直接回对话框接着问。我是你的老师，随时可以打断。</p>
+</main>
+<script>
+document.querySelectorAll('#layers .layer').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var open = btn.getAttribute('aria-expanded') === 'true';
+    btn.setAttribute('aria-expanded', String(!open));
+  });
+});
+document.querySelectorAll('.quiz').forEach(function (q) {
+  var ans = Number(q.dataset.answer);
+  var opts = q.querySelectorAll('.opt');
+  var fb = q.querySelector('.fb');
+  opts.forEach(function (opt, i) {
+    opt.addEventListener('click', function () {
+      opts.forEach(function (o) { o.classList.remove('correct', 'wrong'); });
+      if (i === ans) {
+        opt.classList.add('correct');
+        fb.textContent = '对了。';
+      } else {
+        opt.classList.add('wrong');
+        opts[ans].classList.add('correct');
+        fb.textContent = '再看一眼上面那张表，正确答案标绿了。';
+      }
+    });
+  });
+});
+</script>
+</body>
+</html>

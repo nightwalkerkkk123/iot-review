@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 2 课 · 考试解题速通：五种题型，五套动作</title>
+<link rel="stylesheet" href="../assets/base.css">
+</head>
+<body>
+<main>
+<p class="kicker">智能物联网 · 第 2 课 · 预计 15 分钟</p>
+<h1>考试解题速通：五种题型，五套动作</h1>
+<p class="sub">学完这一课，拿到卷子知道先做什么、每种题怎么下笔、哪里最容易丢分。</p>
+
+<h2>一、先看卷面</h2>
+<p>通用题库里最常见的分值配比（具体以老师为准）：</p>
+<table>
+  <tr><th>题型</th><th>常见占比</th><th>目标</th></tr>
+  <tr><td>选择题</td><td>30–40%</td><td>拿 9 成</td></tr>
+  <tr><td>填空题</td><td>15–20%</td><td>背固定搭配</td></tr>
+  <tr><td>判断题</td><td>10%</td><td>找反词</td></tr>
+  <tr><td>简答题</td><td>25–30%</td><td>要点编号，踩点给分</td></tr>
+  <tr><td>论述 / 设计题</td><td>20%</td><td>套四层模板，写满</td></tr>
+</table>
+<blockquote>时间策略：选择、填空先扫一遍，不会的标记跳过；简答按要点写；设计题至少留 20 分钟。最后 10 分钟回头检查。</blockquote>
+
+<h2>二、五套动作</h2>
+
+<h3>1. 选择题：三步排除</h3>
+<ol>
+  <li>先排除带绝对词的选项：「一定」「所有」「必须」。</li>
+  <li>再排除层级错位：「会话层」「物理层」这类不属于物联网分层。</li>
+  <li>剩下两个，抓题干关键词对表（见下方「一句话定位」）。</li>
+</ol>
+
+<h3>2. 填空题：只背固定搭配</h3>
+<ul>
+  <li>组成类：RFID = 标签 + 读写器 + 天线（+ 后端系统）。</li>
+  <li>三字经：物联网三个重要特征 = 普通对象设备化、自治终端互联化、普适服务智能化。</li>
+  <li>场景类：5G 三大场景 = eMBB、mMTC、uRLLC。</li>
+</ul>
+
+<h3>3. 判断题：找反词</h3>
+<ul>
+  <li>「RFID 是<strong>接触式</strong>」→ 错，是非接触式。</li>
+  <li>「NB-IoT <strong>必须</strong>依赖 5G 核心网」→ 错。</li>
+  <li>「传感器<strong>不是</strong>感知层的设备」→ 错。</li>
+</ul>
+
+<h3>4. 简答题：三段式</h3>
+<ol>
+  <li>第一句：一句话定义。</li>
+  <li>中间：编号列 3–4 个要点，每个要点一个关键词。</li>
+  <li>最后：一句生活例子，或一句区别。</li>
+</ol>
+<p>例：「物联网和互联网的区别」→ 一句话 + 4 点（对象、数据、需求、闭环）+ 一句例子。</p>
+
+<h3>5. 设计 / 论述题：四层模板</h3>
+<ol>
+  <li>感知层：写 3 个具体传感器 / 设备，加一句接口或执行器。</li>
+  <li>网络层：写接入方式（Wi-Fi / LoRa / NB-IoT / 5G）+ 网关。</li>
+  <li>管理服务层：写数据库、平台、算法或模型。</li>
+  <li>综合应用层：写 App / 后台 + 一条闭环（采集 → 判断 → 控制）。</li>
+  <li>最后补一句安全：认证、加密、权限。</li>
+</ol>
+<p>例：智能垃圾桶 = 重量/满溢传感器 + RFID 刷卡（感知）→ NB-IoT（网络）→ 云平台 + 分类模型（管理）→ 积分 App 与清运调度（应用）。</p>
+
+<h2>三、真题演示</h2>
+
+<div class="quiz" data-answer="2">
+  <p>例 1（选择）不属于物联网三层架构的是：</p>
+  <button class="opt" type="button">感知层</button>
+  <button class="opt" type="button">网络层</button>
+  <button class="opt" type="button">会话层</button>
+  <button class="opt" type="button">应用层</button>
+  <div class="fb"></div>
+</div>
+<p class="sub">动作：会话层属于 OSI 七层模型，不是物联网分层。答案 C。</p>
+
+<div class="quiz" data-answer="0">
+  <p>例 2（选择）RFID 卡按供电方式可分为：</p>
+  <button class="opt" type="button">有源标签和无源标签</button>
+  <button class="opt" type="button">低频标签和高频标签</button>
+  <button class="opt" type="button">接触式和非接触式</button>
+  <button class="opt" type="button">只读标签和读写标签</button>
+  <div class="fb"></div>
+</div>
+<p class="sub">动作：题干问「供电方式」，直接对「有源 / 无源」。答案 A。</p>
+
+<div class="quiz" data-answer="1">
+  <p>例 3（判断）RFID 是一种接触式的自动识别技术。</p>
+  <button class="opt" type="button">正确</button>
+  <button class="opt" type="button">错误</button>
+  <div class="fb"></div>
+</div>
+<p class="sub">动作：找反词「接触式」。RFID 靠射频信号，非接触。答案：错误。</p>
+
+<h2>四、口径陷阱（重点）</h2>
+<p>网上通用题库和本课程课件有两套说法，<strong>以课件为准</strong>：</p>
+<table>
+  <tr><th>说法</th><th>通用题库常见</th><th>本课程课件</th></tr>
+  <tr><td>物联网特征</td><td>全面感知、可靠传输、智能处理</td><td>普通对象设备化、自治终端互联化、普适服务智能化</td></tr>
+  <tr><td>分层</td><td>感知层、网络层、应用层（三层）</td><td>感知识别、网络构建、管理服务、综合应用（四层）</td></tr>
+  <tr><td>RFID 组成</td><td>标签、读写器、中间件</td><td>标签、阅读器、天线（三大组件）</td></tr>
+</table>
+<p>答简答题时，先写课件口径，再补一句通用说法，两边都不丢分。</p>
+
+<h2>五、30 秒口诀</h2>
+<blockquote>选择先排错，填空背搭配，判断找反词，简答三段式，设计套四层。</blockquote>
+
+<h2>六、来源</h2>
+<ul>
+  <li>真题来源：公开网络题库（<a href="https://www.iotword.com/12760.html">iotword 物联网期末复习题</a>、<a href="https://www.renrendoc.com/paper/537178661.html">高校物联网导论题库</a>），均为 2026 年 12 月 29 日检索。</li>
+  <li>课件口径：<a href="../00_复习总纲.md">00_复习总纲.md</a> 与第 1 章课件文字稿。</li>
+  <li>下一课预告：第 3 课 · 感知识别层（条形码与 RFID）。</li>
+</ul>
+<p>哪里看不懂，直接回对话框问我。</p>
+</main>
+<script>
+document.querySelectorAll('.quiz').forEach(function (q) {
+  var ans = Number(q.dataset.answer);
+  var opts = q.querySelectorAll('.opt');
+  var fb = q.querySelector('.fb');
+  opts.forEach(function (opt, i) {
+    opt.addEventListener('click', function () {
+      opts.forEach(function (o) { o.classList.remove('correct', 'wrong'); });
+      if (i === ans) {
+        opt.classList.add('correct');
+        fb.textContent = '对了。';
+      } else {
+        opt.classList.add('wrong');
+        opts[ans].classList.add('correct');
+        fb.textContent = '正确答案已标绿，对照上面的动作再想一遍。';
+      }
+    });
+  });
+});
+</script>
+</body>
+</html>
